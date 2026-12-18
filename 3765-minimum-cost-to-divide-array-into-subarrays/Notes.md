@@ -1,0 +1,1 @@
+<h2>minimum-cost-to-divide-array-into-subarrays Notes</h2><hr>[ Time taken: 58m 52s ]
